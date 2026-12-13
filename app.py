@@ -7,8 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1iG-GbKhdbBuvixkeFT6soovSGLjitj1g
 """
 
-!pip install streamlit
-
 """## 1. Imports and configuration"""
 
 """
